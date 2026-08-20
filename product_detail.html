@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Products - RedStore</title>
+    <link rel="icon" type="image/x-icon" href="./images/logo.png" />
+    <link rel="stylesheet" href="/css/style.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+        integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- ! Container start -->
+    <div class="container">
+        <!-- ! Navbar Start -->
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="./images/logo.png" alt="logo" width="125px">
+                </a>
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="account.html">Account</a></li>
+                </ul>
+            </nav>
+            <a href="cart.html">
+                <img src="./images/cart.png" alt="" class="cart_img">
+            </a>
+            <img src="./images/menu.png" alt="" class="menu-icon" onclick="menutoggle()">
+        </div>
+        <!-- ! Navbar End -->
+    </div>
+    <!-- ! Single Product Details Start -->
+    <div class="small_container single-product">
+        <div class="row">
+            <div class="col-2">
+                <img src="./images/gallery-1.jpg" alt="" width="100%" id="ProductImg">
+                <div class="small-img-row">
+                    <div class="small-img-row">
+                        <div class="small-img-col">
+                            <img src="./images/gallery-1.jpg" alt="" width="100%" class="small-img">
+                        </div>
+                        <div class="small-img-col">
+                            <img src="./images/gallery-2.jpg" alt="" width="100%" class="small-img">
+                        </div>
+                        <div class="small-img-col">
+                            <img src="./images/gallery-3.jpg" alt="" width="100%" class="small-img">
+                        </div>
+                        <div class="small-img-col">
+                            <img src="./images/gallery-4.jpg" alt="" width="100%" class="small-img">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-2">
+                <p>Home / T-Shirt</p>
+                <h1>Red Print T-Shirt by HRX</h1>
+                <h4>$50.00</h4>
+                <select name="" id="">
+                    <option value="">Select Size</option>
+                    <option value="">XXL</option>
+                    <option value="">XL</option>
+                    <option value="">Large</option>
+                    <option value="">Medium</option>
+                    <option value="">Small</option>
+                </select>
+                <input type="number" value="1">
+                <a href="#" class="btn">Add to Cart</a>
+                <h3>Product Details <i class="fa-solid fa-indent"></i></h3>
+                <br>
+                <p>Give your summer wardrobe a style upgrade with the HRX Men's Active T-shirt. Team it with a pair
+                    of shorts for your morning workout or a denims for an evening out with the guys.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- ! Single Product Details End -->
+
+    <!-- ! Title -->
+    <div class="small_container">
+        <div class="row row-2">
+            <h2>Related Products</h2>
+            <p>View More</p>
+        </div>
+    </div>
+
+    <!-- ! Container end -->
+    <div class="small_container">
+        <div class="row">
+
+            <div class="col-4">
+                <img src="./images/product-9.jpg" alt="Round Dial Black Watch" />
+                <h4>Sporty Black Watch</h4>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p>&dollar;95.00</p>
+            </div>
+            <div class="col-4">
+                <img src="./images/product-10.jpg" alt="Black & Red Running Shoes" />
+                <h4>Black & Red Running Shoes</h4>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p>&dollar;89.99</p>
+            </div>
+            <div class="col-4">
+                <img src="./images/product-11.jpg" alt="Grey Slip-On Shoes" />
+                <h4>Grey Slip-On Shoes</h4>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p>&dollar;65.00</p>
+            </div>
+            <div class="col-4">
+                <img src="./images/product-12.jpg" alt="Black Joggers" />
+                <h4>Men's Black Joggers</h4>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p>&dollar;49.99</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ! Footer Start -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="/images/app-store.png" alt="">
+                        <img src="/images/play-store.png" alt="">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="./images/logo-white.png" />
+                    <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.
+                    </p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Usefyll Link</h3>
+                    <ul>
+                        <li><a href="">Coupons</a></li>
+                        <li><a href="">Blog Post</a></li>
+                        <li><a href="">Return Policy</a></li>
+                        <li><a href="">Join Affiliate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow US</h3>
+                    <ul>
+                        <li><a href="">Facebook</a></li>
+                        <li><a href="">Twitter</a></li>
+                        <li><a href="">Instagram</a></li>
+                        <li><a href="">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">
+                &copy; 2025 BilalCode. Made with <i class="fa-solid fa-heart" style="color: red;"></i> &lt;/&gt;. All
+                rights
+                reserved.
+            </p>
+
+        </div>
+    </div>
+    <!-- ! Footer End -->
+
+    <!-- ! Script -->
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = '0px';
+
+        function menutoggle() {
+            if (MenuItems.style.maxHeight === '0px') {
+                MenuItems.style.maxHeight = '200px';
+            }
+            else {
+                MenuItems.style.maxHeight = '0px';
+            }
+        }
+    </script>
+
+    <!-- ! js for product gallery -->
+    <script>
+        var ProductImg = document.getElementById("ProductImg");
+        var SmallImg = document.getElementsByClassName("small-img");
+
+        for (let i = 0; i < SmallImg.length; i++) {
+            SmallImg[i].onclick = function () {
+                ProductImg.src = SmallImg[i].src;
+            }
+        }
+
+    </script>
+</body>
+
+</html>

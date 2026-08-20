@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RedStore - Stylish Sportswear & Fitness Fashion Online</title>
+  <meta name="description"
+    content="Shop premium sportswear, running shoes, and fitness accessories at RedStore. Affordable prices, top brands, and exclusive deals. Free delivery & easy returns.">
+  <meta name="keywords"
+    content="sportswear, fitness clothing, gym wear, running shoes, workout clothes, RedStore, eCommerce, buy online, men's fashion, women's fashion">
+  <meta name="author" content="BilalCode">
+
+  <meta property="og:title" content="RedStore - Shop Premium Sportswear Online">
+  <meta property="og:description"
+    content="Explore top fitness apparel, gym accessories, and trending footwear. Trusted by thousands.">
+  <meta property="og:image" content="https://bilalecommerce.vercel.app/images/og-banner.jpg">
+  <meta property="og:url" content="https://bilalecommerce.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ff523b">
+
+  <link rel="icon" type="image/x-icon" href="./images/logo.png" />
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body>
+  <!-- ! Header start -->
+  <div class="header">
+    <div class="container">
+      <!-- ! Navbar Start -->
+      <div class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="./images/logo.png" alt="logo" width="125px">
+          </a>
+        </div>
+        <nav>
+          <ul id="MenuItems">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </nav>
+        <a href="cart.html">
+          <img src="./images/cart.png" alt="" class="cart_img">
+        </a>
+        <img src="./images/menu.png" alt="" class="menu-icon" onclick="menutoggle()">
+      </div>
+      <!-- ! Navbar End -->
+
+      <!-- ! Hero section Start -->
+      <div class="row">
+        <div class="col-2">
+          <h1>Shop Trendy Sportswear & Fitness Gear</h1>
+          <p>RedStore offers a wide range of premium fitness clothing and athletic accessories at unbeatable prices.
+            Perfect for gym lovers and active lifestyles.</p>
+          <a href="products.html" class="btn">Browse Collection &#8594;</a>
+        </div>
+        <div class="col-2">
+          <img src="/images/image1.png" alt="">
+        </div>
+      </div>
+      <!-- ! Hero section End -->
+    </div>
+    <!-- ! Header end -->
+  </div>
+
+
+  <!-- ! Feature categories Start -->
+  <div class="categories">
+    <div class="small_container">
+      <h2 class="title">Shop by Category</h2>
+      <div class="row">
+        <div class="col-3">
+          <img src="./images/category-1.jpg" alt="Men's Sportswear Collection" loading="lazy">
+        </div>
+        <div class="col-3">
+          <img src="./images/category-2.jpg" alt="Women's Fitness Apparel" loading="lazy">
+        </div>
+        <div class="col-3">
+          <img src="./images/category-3.jpg" alt="Gym Accessories and Gear" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ! Feature categories End -->
+
+  <!-- ! Feature Product Start -->
+  <div class="small_container">
+    <h2 class="title">Featured Products</h2>
+    <div class="row">
+
+      <div class="col-4">
+        <a href="product_detail.html">
+          <img src="./images/product-1.jpg" alt="Maroon Graphic T-Shirt" loading="lazy" />
+        </a>
+        <a href="product_detail.html">
+          <h4>Maroon Graphic T-Shirt</h4>
+        </a>
+        <p>Soft cotton, slim-fit athletic tee for daily workouts.</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <p>&dollar;29.99</p>
+      </div>
+
+      <div class="col-4">
+        <a href="product_detail.html">
+          <img src="./images/product-2.jpg" alt="Black Running Shoes" loading="lazy" />
+        </a>
+        <a href="product_detail.html">
+          <h4>Black Running Shoes</h4>
+        </a>
+        <p>Lightweight and breathable with cushioned support for runners.</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <p>&dollar;59.99</p>
+      </div>
+
+      <div class="col-4">
+        <a href="product_detail.html">
+          <img src="./images/product-3.jpg" alt="Grey Joggers" loading="lazy" />
+        </a>
+        <a href="product_detail.html">
+          <h4>Grey Joggers</h4>
+        </a>
+        <p>Comfortable stretch joggers perfect for workouts or casual wear.</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <p>&dollar;39.99</p>
+      </div>
+
+      <div class="col-4">
+        <a href="product_detail.html">
+          <img src="./images/product-4.jpg" alt="Blue Activewear Set" loading="lazy" />
+        </a>
+        <a href="product_detail.html">
+          <h4>Blue Activewear Set</h4>
+        </a>
+        <p>Matching top and leggings for high-performance training sessions.</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <p>&dollar;49.99</p>
+      </div>
+
+    </div>
+  </div>
+  <!-- ! Feature Product End -->
+
+  <!-- ! Offer Start -->
+  <div class="offer">
+    <div class="small_container">
+      <div class="row">
+        <div class="col-2">
+          <img src="./images/exclusive.png" class="offer-img" alt="">
+        </div>
+        <div class="col-2">
+          <p>Exclusively Available on RedStore</p>
+          <h1>Smart Band 4</h1>
+          <small>The Mi Smart Band 4 features a 39.9% larger (than Mi Band 3) AMOLED color full-touch display with
+            adjustable brightness, so everything is clear as can be.</small>
+          <br>
+          <a href="" class="btn">Bug Now &#8594</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ! Offer End -->
+
+  <!-- ! Testinomial Start -->
+  <div class="testimonial">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+            industry's standard dummy text ever</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <img src="/images/user-1.png" alt="">
+          <h3>Sean Parker</h3>
+        </div>
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+            industry's standard dummy text ever</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <img src="/images/user-2.png" alt="">
+          <h3>Mike Smith</h3>
+        </div>
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+            industry's standard dummy text ever</p>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <img src="/images/user-3.png" alt="">
+          <h3>Mabel Joe</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ! Testinomial End -->
+
+  <!-- ! Brands Start -->
+  <div class="brand">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-5">
+          <img src="/images/logo-coca-cola.png" alt="">
+        </div>
+        <div class="col-5">
+          <img src="/images/logo-godrej.png" alt="">
+        </div>
+        <div class="col-5">
+          <img src="/images/logo-oppo.png" alt="">
+        </div>
+        <div class="col-5">
+          <img src="/images/logo-paypal.png" alt="">
+        </div>
+        <div class="col-5">
+          <img src="/images/logo-philips.png" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ! Brands End -->
+
+  <!-- ! Footer Start -->
+  <div class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="footer-col-1">
+          <h3>Download Our App</h3>
+          <p>Download App for Android and ios mobile phone.</p>
+          <div class="app-logo">
+            <img src="/images/app-store.png" alt="">
+            <img src="/images/play-store.png" alt="">
+          </div>
+        </div>
+        <div class="footer-col-2">
+          <img src="./images/logo-white.png" />
+          <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.</p>
+        </div>
+        <div class="footer-col-3">
+          <h3>Usefyll Link</h3>
+          <ul>
+            <li><a href="">Coupons</a></li>
+            <li><a href="">Blog Post</a></li>
+            <li><a href="">Return Policy</a></li>
+            <li><a href="">Join Affiliate</a></li>
+          </ul>
+        </div>
+        <div class="footer-col-4">
+          <h3>Follow US</h3>
+          <ul>
+            <li><a href="">Facebook</a></li>
+            <li><a href="">Twitter</a></li>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright">
+        &copy; 2025 BilalCode. Made with <i class="fa-solid fa-heart" style="color: red;"></i> &lt;/&gt;. All rights
+        reserved.
+      </p>
+
+    </div>
+  </div>
+  <!-- ! Footer End -->
+
+  <!-- ! Script -->
+  <script>
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = '0px';
+
+    function menutoggle() {
+      if (MenuItems.style.maxHeight === '0px') {
+        MenuItems.style.maxHeight = '200px';
+      }
+      else {
+        MenuItems.style.maxHeight = '0px';
+      }
+    }
+  </script>
+</body>
+
+</html>
