@@ -4,7 +4,7 @@ A fully responsive, modern ecommerce frontend for a sportswear and fitness fashi
 
 ## Live Demo
 
-**[bilalecommerce.vercel.app](https://bilalecommerce.vercel.app/)**
+**[[bilalecommerce.vercel.app](https://redstore-bybilal.vercel.app/)])**
 
 ## Tech Stack
 
